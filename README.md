@@ -13,43 +13,14 @@ A responsive, modern website built with HTML and CSS, featuring a gradient desig
   - **Contact**: Contact information including email, phone, and address.
 - **Styling**: Uses CSS gradients, shadows, and hover effects for an attractive UI.
 - **Mobile Responsiveness**: Navigation stacks vertically on mobile, columns stack, and font sizes adjust.
+  <br>
+  <br>
+  
+- **screenshots of the mobile view, checking in chrome:**
+<br>
+<img width="533" height="1218" alt="image" src="https://github.com/user-attachments/assets/632ede60-925f-43cc-9ef3-ba31e0adeb73" />
+<br>
 
-## Technologies Used
+- **Laptop View:**
 
-- HTML5
-- CSS3 (with media queries for responsiveness)
-
-## How to Run
-
-1. Clone the repository:
-   ```
-   git clone https://github.com/Karthikn-code/Task-4.git
-   ```
-2. Navigate to the project directory:
-   ```
-   cd Task-4
-   ```
-3. Open `index.html` in a web browser, or serve it locally using a simple HTTP server.
-
-   For example, using Python:
-   ```
-   python -m http.server 8000
-   ```
-   Then open http://localhost:8000 in your browser.
-
-## Project Structure
-
-- `index.html`: The main HTML file containing the website structure and inline CSS.
-
-## Browser Compatibility
-
-- Tested on modern browsers (Chrome, Firefox, Safari, Edge).
-- Responsive design ensures compatibility with mobile devices.
-
-## Contributing
-
-Feel free to fork the repository and submit pull requests for improvements.
-
-## License
-
-This project is open-source and available under the MIT License.
+<img width="1880" height="1875" alt="image" src="https://github.com/user-attachments/assets/5c056df6-07cd-4129-b51e-62ee718d6ad8" />
