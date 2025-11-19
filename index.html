@@ -1,0 +1,256 @@
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile-Friendly Website</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ecf0f1;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            margin: 0 20px;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 36px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        p {
+            text-align: center;
+            color: #ecf0f1;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .columns {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .column {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .column:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        .column h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .column p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Media Queries for Mobile Responsiveness */
+        @media (max-width: 768px) {
+            header {
+                padding: 15px;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+                margin-top: 15px;
+            }
+
+            nav li {
+                margin: 10px 0;
+            }
+
+            .container {
+                padding: 20px 10px;
+            }
+
+            .columns {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .column {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+
+            .column h2 {
+                font-size: 22px;
+            }
+
+            .column p {
+                font-size: 14px;
+            }
+
+            section h2 {
+                font-size: 28px;
+            }
+
+            section p {
+                font-size: 16px;
+            }
+
+            .cta {
+                padding: 20px;
+                margin: 40px 0;
+            }
+
+            .cta button {
+                width: 100%;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">My Website</div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>Welcome to Our Website</h1>
+        <p>Discover amazing features and services tailored for you. Explore our offerings below.</p>
+    </div>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Us</h2>
+            <p>We are a passionate team dedicated to empowering individuals and businesses to achieve their full potential. Our mission is to provide innovative solutions that inspire growth, foster creativity, and drive success in an ever-evolving world.</p>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <div class="columns">
+                <div class="column">
+                    <h3>Feature 1</h3>
+                    <p>Unlock your potential with our cutting-edge tools designed for success. Achieve more in less time and turn your dreams into reality with our proven strategies that empower you to excel in every endeavor.</p>
+                </div>
+                <div class="column">
+                    <h3>Feature 2</h3>
+                    <p>Transform your life with innovative solutions that inspire growth. Embrace change, seize opportunities, and build the future you deserve with our dynamic platform that motivates and guides you towards greatness.</p>
+                </div>
+                <div class="column">
+                    <h3>Feature 3</h3>
+                    <p>Join a thriving community of achievers who are making waves. Be part of something bigger, connect with like-minded individuals, and elevate your journey with support that fuels your passion and drives your ambitions.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="cta">
+            <h2>Get Started Today</h2>
+            <p>Ready to transform your experience? Contact us now!</p>
+            <button>Contact Us</button>
+        </div>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions or need assistance? Reach out to us!</p>
+            <p>Email: info@mywebsite.com</p>
+            <p>Phone: (123) 456-7890</p>
+            <p>Address: 123 Main Street, City, State 12345</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 My Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>
